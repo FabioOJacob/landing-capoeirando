@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aprenda Capoeira autêntica com metodologia aprovada por Mestres. Teste grátis por 7 dias.">
+    <title>Capoeirando - Aprenda Capoeira Autêntica no Seu Ritmo</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #fff;
+        }
+        
+        /* NAVEGAÇÃO */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 5%;
+            background: #fff;
+            border-bottom: 1px solid #eee;
+        }
+        
+        nav strong {
+            font-size: 1.5rem;
+            color: #d4a300;
+        }
+        
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 1.5rem;
+        }
+        
+        nav a {
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+        }
+        
+        /* HERO */
+        header section {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 3rem 5%;
+            text-align: center;
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            line-height: 1.2;
+            color: #1a1a1a;
+            margin-bottom: 1.5rem;
+            font-weight: 700;
+        }
+        
+        header section > p:first-of-type {
+            font-size: 1.25rem;
+            color: #555;
+            margin-bottom: 2rem;
+        }
+        
+        header section > div:first-of-type {
+            background: #f5f5f5;
+            border: 2px dashed #ddd;
+            padding: 3rem 1rem;
+            margin: 2rem auto;
+            max-width: 600px;
+            border-radius: 8px;
+        }
+        
+        /* CTA PRIMÁRIO */
+        header section > div:nth-of-type(2) {
+            margin: 2rem auto;
+        }
+        
+        header section > div:nth-of-type(2) a {
+            display: inline-block;
+            background: #d4a300;
+            color: #fff;
+            padding: 1.25rem 3rem;
+            font-size: 1.25rem;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 700;
+            transition: background 0.3s;
+            box-shadow: 0 4px 12px rgba(212, 163, 0, 0.3);
+        }
+        
+        header section > div:nth-of-type(2) a:hover {
+            background: #b88f00;
+        }
+        
+        header section > div:nth-of-type(2) p {
+            margin-top: 0.75rem;
+            font-size: 0.9rem;
+            color: #777;
+        }
+        
+        /* SELO AUTORIDADE */
+        header section > div:last-of-type {
+            margin-top: 2rem;
+            padding: 1rem;
+            background: #f9f9f9;
+            border-radius: 8px;
+            display: inline-block;
+        }
+        
+        /* SEÇÕES */
+        section {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 4rem 5%;
+        }
+        
+        h2 {
+            font-size: 2rem;
+            color: #1a1a1a;
+            margin-bottom: 2rem;
+            text-align: center;
+            font-weight: 700;
+        }
+        
+        h3 {
+            font-size: 1.5rem;
+            color: #1a1a1a;
+            margin-bottom: 1rem;
+            font-weight: 600;
+        }
+        
+        /* DORES E SOLUÇÃO */
+        main > section:first-of-type {
+            background: #fafafa;
+        }
+        
+        main > section:first-of-type > div {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        
+        article {
+            background: #fff;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+        
+        article p {
+            color: #555;
+        }
+        
+        /* PROVA DE AUTORIDADE */
+        main > section:nth-of-type(2) {
+            background: #fff8e6;
+        }
+        
+        main > section:nth-of-type(2) > p:first-of-type {
+            text-align: center;
+            font-size: 1.1rem;
+            color: #555;
+            margin-bottom: 2rem;
+        }
+        
+        main > section:nth-of-type(2) > div {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+        
+        figure {
+            text-align: center;
+            background: #fff;
+            padding: 1.5rem;
+            border-radius: 8px;
+        }
+        
+        figure > p {
+            background: #f0f0f0;
+            padding: 4rem 1rem;
+            border-radius: 50%;
+            margin-bottom: 1rem;
+            width: 150px;
+            height: 150px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1rem;
+        }
+        
+        figcaption strong {
+            display: block;
+            color: #d4a300;
+            font-size: 1.1rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        figcaption p {
+            font-size: 0.9rem;
+            color: #666;
+        }
+        
+        main > section:nth-of-type(2) > p:last-of-type {
+            text-align: center;
+            font-style: italic;
+            color: #555;
+            font-size: 1.1rem;
+            margin-top: 2rem;
+            padding: 1.5rem;
+            background: #fff;
+            border-radius: 8px;
+        }
+        
+        /* RECURSOS */
+        #recursos {
+            background: #fff;
+        }
+        
+        #recursos article {
+            margin-bottom: 2rem;
+        }
+        
+        #recursos ul {
+            list-style: none;
+            margin-top: 1rem;
+        }
+        
+        #recursos li {
+            padding: 0.5rem 0 0.5rem 1.5rem;
+            position: relative;
+            color: #555;
+        }
+        
+        #recursos li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #d4a300;
+            font-weight: bold;
+        }
+        
+        /* PROVA SOCIAL */
+        #depoimentos {
+            background: #fafafa;
+            text-align: center;
+        }
+        
+        blockquote {
+            background: #fff;
+            padding: 2rem;
+            border-radius: 8px;
+            max-width: 700px;
+            margin: 2rem auto;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+        }
+        
+        blockquote > p:first-of-type {
+            background: #f0f0f0;
+            padding: 3rem 1rem;
+            border-radius: 8px;
+            margin-bottom: 1.5rem;
+        }
+        
+        blockquote > p:nth-of-type(2) {
+            font-size: 1.1rem;
+            color: #333;
+            line-height: 1.8;
+            font-style: italic;
+        }
+        
+        blockquote footer {
+            text-align: center;
+            color: #666;
+            margin-top: 1rem;
+        }
+        
+        #depoimentos > div:first-of-type {
+            margin: 2rem 0;
+        }
+        
+        #depoimentos > div:first-of-type p:first-child {
+            font-size: 1.2rem;
+            color: #333;
+            margin-bottom: 1rem;
+        }
+        
+        /* CTA FINAL */
+        #depoimentos > div:last-of-type {
+            background: linear-gradient(135deg, #d4a300 0%, #b88f00 100%);
+            padding: 3rem 2rem;
+            border-radius: 12px;
+            margin-top: 3rem;
+        }
+        
+        #depoimentos > div:last-of-type h3 {
+            color: #fff;
+            margin-bottom: 1.5rem;
+        }
+        
+        #depoimentos > div:last-of-type a {
+            display: inline-block;
+            background: #fff;
+            color: #d4a300;
+            padding: 1.25rem 3rem;
+            font-size: 1.25rem;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 700;
+            transition: transform 0.3s;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+        }
+        
+        #depoimentos > div:last-of-type a:hover {
+            transform: translateY(-2px);
+        }
+        
+        #depoimentos > div:last-of-type > p {
+            color: #fff;
+            margin-top: 1rem;
+            opacity: 0.95;
+        }
+        
+        /* FAQ */
+        #faq {
+            background: #fff;
+        }
+        
+        details {
+            background: #fafafa;
+            padding: 1.5rem;
+            margin-bottom: 1rem;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+        
+        summary {
+            cursor: pointer;
+            font-size: 1.1rem;
+        }
+        
+        details p {
+            margin-top: 1rem;
+            color: #555;
+            line-height: 1.8;
+        }
+        
+        /* RODAPÉ */
+        body > footer {
+            background: #1a1a1a;
+            color: #fff;
+            padding: 3rem 5%;
+            text-align: center;
+        }
+        
+        body > footer h3, body > footer h4 {
+            color: #d4a300;
+            margin-bottom: 1rem;
+        }
+        
+        body > footer section, body > footer nav {
+            margin-bottom: 2rem;
+        }
+        
+        body > footer ul {
+            list-style: none;
+            display: flex;
+            gap: 1.5rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        
+        body > footer a {
+            color: #aaa;
+            text-decoration: none;
+        }
+        
+        body > footer a:hover {
+            color: #d4a300;
+        }
+        
+        body > footer section:last-of-type p {
+            color: #888;
+            font-size: 0.9rem;
+            margin-top: 0.5rem;
+        }
+        
+        /* RESPONSIVO */
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 1.8rem;
+            }
+            
+            h2 {
+                font-size: 1.5rem;
+            }
+            
+            nav ul {
+                display: none;
+            }
+            
+            header section > div:nth-of-type(2) a {
+                padding: 1rem 2rem;
+                font-size: 1.1rem;
+            }
+            
+            #depoimentos > div:last-of-type a {
+                padding: 1rem 2rem;
+                font-size: 1.1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HERO - ACIMA DA DOBRA -->
+    <header>
+        <nav>
+            <strong>Capoeirando</strong>
+            <ul>
+                <li><a href="#recursos">Recursos</a></li>
+                <li><a href="#depoimentos">Depoimentos</a></li>
+                <li><a href="#faq">FAQ</a></li>
+            </ul>
+        </nav>
+
+        <section>
+            <h1>Aprenda Capoeira Autêntica Mesmo com Apenas 15 Minutos por Dia</h1>
+            
+            <p><strong>Treine no seu ritmo com metodologia validada por Mestres reconhecidos. Sem perder a essência da roda.</strong></p>
+
+            <!-- PLACEHOLDER: Mockup do App -->
+            <div>
+                <p>[IMAGEM: Mockup do aplicativo mostrando interface de treino de movimentos]</p>
+            </div>
+
+            <!-- CTA PRIMÁRIO -->
+            <div>
+                <a href="#teste-gratis">
+                    <strong>TESTE GRÁTIS POR 7 DIAS</strong>
+                </a>
+                <p>Sem cartão de crédito. Cancele quando quiser.</p>
+            </div>
+
+            <!-- SELO DE AUTORIDADE -->
+            <div>
+                <p>[SELO: Metodologia aprovada por Mestres certificados | +10.000 alunos]</p>
+            </div>
+        </section>
+    </header>
+    <!-- FIM HERO -->
+
+    <main>
+        <!-- DORES E SOLUÇÃO -->
+        <section>
+            <h2>Você Quer Evoluir na Capoeira, Mas...</h2>
+
+            <div>
+                <article>
+                    <h3>😓 Treina Sozinha e Sente que Não Progride</h3>
+                    <p>Sem orientação clara, você repete os mesmos movimentos sem saber se está correto. O Capoeirando oferece feedback visual e progressão estruturada para cada movimento.</p>
+                </article>
+
+                <article>
+                    <h3>🎵 Insegurança com os Instrumentos e Cantos</h3>
+                    <p>Chegar na roda sem dominar a musicalidade gera ansiedade. Nosso módulo de Musicalidade te ensina berimbau, pandeiro e cantos tradicionais passo a passo.</p>
+                </article>
+
+                <article>
+                    <h3>📅 Falta de Tempo para Ir à Academia</h3>
+                    <p>Rotina corrida não combina com horários fixos. Treine quando e onde quiser: 15 minutos no seu quarto valem mais que zero na academia.</p>
+                </article>
+            </div>
+        </section>
+        <!-- FIM DORES E SOLUÇÃO -->
+
+        <!-- PROVA DE AUTORIDADE -->
+        <section>
+            <h2>Metodologia Criada e Validada por Mestres de Capoeira</h2>
+            
+            <p>Não é qualquer tutorial de internet. Cada aula foi desenvolvida por capoeiristas com décadas de experiência e reconhecimento internacional.</p>
+
+            <!-- PLACEHOLDER: Fotos dos Mestres -->
+            <div>
+                <figure>
+                    <p>[FOTO: Mestre João Silva]</p>
+                    <figcaption>
+                        <strong>Mestre João Silva</strong>
+                        <p>35 anos de Capoeira Angola | Fundador do Grupo Raízes</p>
+                    </figcaption>
+                </figure>
+
+                <figure>
+                    <p>[FOTO: Mestre Ana Costa]</p>
+                    <figcaption>
+                        <strong>Mestre Ana Costa</strong>
+                        <p>Contramestre desde 2008 | Especialista em Musicalidade</p>
+                    </figcaption>
+                </figure>
+
+                <figure>
+                    <p>[FOTO: Mestre Carlos Ribeiro]</p>
+                    <figcaption>
+                        <strong>Mestre Carlos Ribeiro</strong>
+                        <p>Instrutor certificado | 20 anos de ensino em rodas pelo Brasil</p>
+                    </figcaption>
+                </figure>
+            </div>
+
+            <p><em>"A capoeira digital precisa respeitar a tradição. Cada movimento aqui carrega história e fundamento."</em> - Mestre João Silva</p>
+        </section>
+        <!-- FIM PROVA DE AUTORIDADE -->
+
+        <!-- RECURSOS DO APP (PILARES) -->
+        <section id="recursos">
+            <h2>Tudo que Você Precisa para Evoluir na Capoeira</h2>
+
+            <article>
+                <h3>💪 Movimentos e Técnica</h3>
+                <p>Biblioteca completa de movimentos (básico ao avançado) com vídeos em múltiplos ângulos, progressões estruturadas e correções dos erros mais comuns.</p>
+                <ul>
+                    <li>Ginga, Aú, Meia-lua, Martelo e mais</li>
+                    <li>Sequências de treino personalizadas</li>
+                    <li>Marcação de progresso e metas</li>
+                </ul>
+            </article>
+
+            <article>
+                <h3>🎵 Musicalidade Completa</h3>
+                <p>Aprenda instrumentos (berimbau, pandeiro, atabaque) e os cantos tradicionais que você ouve na roda. Aulas de ritmo, toques e letras com significado.</p>
+                <ul>
+                    <li>Toques de berimbau explicados nota por nota</li>
+                    <li>Cantigas com tradução e contexto histórico</li>
+                    <li>Exercícios de ritmo e sincronização</li>
+                </ul>
+            </article>
+
+            <article>
+                <h3>📚 História e Cultura</h3>
+                <p>Entenda a origem, os rituais e o significado por trás de cada gesto. Capoeira é mais que movimento: é resistência, cultura e comunidade.</p>
+                <ul>
+                    <li>Documentários e entrevistas com Mestres</li>
+                    <li>Contexto histórico dos golpes e toques</li>
+                    <li>Filosofia e mandinga</li>
+                </ul>
+            </article>
+        </section>
+        <!-- FIM RECURSOS DO APP -->
+
+        <!-- PROVA SOCIAL E CTA FINAL -->
+        <section id="depoimentos">
+            <h2>Quem Treina com o Capoeirando Evolui de Verdade</h2>
+
+            <!-- PLACEHOLDER: Depoimento -->
+            <blockquote>
+                <p>[FOTO: Usuária praticando]</p>
+                <p>"Em 3 meses usando o Capoeirando consegui finalmente tocar berimbau na roda e executar a sequência de angola que travava há anos. O feedback dos Mestres é o diferencial."</p>
+                <footer>
+                    <strong>— Marina Oliveira</strong>, praticante há 4 anos, São Paulo
+                </footer>
+            </blockquote>
+
+            <div>
+                <p><strong>Mais de 10.000 capoeiristas já treinam com a gente</strong></p>
+                <p>[ÍCONES: 4.8 estrelas | App Store e Google Play]</p>
+            </div>
+
+            <!-- CTA FINAL -->
+            <div>
+                <h3>Comece Sua Jornada Hoje. Grátis por 7 Dias.</h3>
+                <a href="#teste-gratis">
+                    <strong>TESTE GRÁTIS POR 7 DIAS</strong>
+                </a>
+                <p>Acesso completo. Sem compromisso. Cancele quando quiser.</p>
+            </div>
+        </section>
+        <!-- FIM PROVA SOCIAL E CTA FINAL -->
+
+        <!-- FAQ -->
+        <section id="faq">
+            <h2>Perguntas Frequentes</h2>
+
+            <details>
+                <summary><strong>Preciso ter experiência prévia em Capoeira?</strong></summary>
+                <p>Não! O Capoeirando tem conteúdo desde o nível iniciante absoluto até avançado. Você começa no seu ritmo e progride com acompanhamento estruturado.</p>
+            </details>
+
+            <details>
+                <summary><strong>Como funciona o teste grátis de 7 dias?</strong></summary>
+                <p>Você tem acesso completo a todos os recursos do aplicativo por 7 dias sem custo. Não pedimos cartão de crédito no cadastro. Após o período, você escolhe se quer assinar.</p>
+            </details>
+
+            <details>
+                <summary><strong>Posso treinar sem equipamentos?</strong></summary>
+                <p>Sim! Os treinos de movimento não exigem nada além de um espaço seguro. Para musicalidade, recomendamos instrumentos, mas oferecemos opções de prática virtual e orientações para começar.</p>
+            </details>
+
+            <details>
+                <summary><strong>O conteúdo é atualizado?</strong></summary>
+                <p>Sim. Adicionamos novos treinos, workshops com Mestres convidados e conteúdo cultural mensalmente. Sua assinatura inclui todas as atualizações.</p>
+            </details>
+
+            <details>
+                <summary><strong>Funciona offline?</strong></summary>
+                <p>Você pode baixar aulas e treinos para praticar sem internet, ideal para quem treina em parques ou locais sem Wi-Fi.</p>
+            </details>
+        </section>
+        <!-- FIM FAQ -->
+
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer>
+        <section>
+            <h3>Capoeirando</h3>
+            <p>Capoeira autêntica, acessível e para todos.</p>
+        </section>
+
+        <nav>
+            <h4>Links Legais</h4>
+            <ul>
+                <li><a href="#termos">Termos de Uso</a></li>
+                <li><a href="#privacidade">Política de Privacidade</a></li>
+                <li><a href="#contato">Contato</a></li>
+                <li><a href="#suporte">Suporte</a></li>
+            </ul>
+        </nav>
+
+        <section>
+            <p>© 2025 Capoeirando. Todos os direitos reservados.</p>
+            <p>Desenvolvido com respeito à tradição e à comunidade capoeirista.</p>
+        </section>
+    </footer>
+    <!-- FIM RODAPÉ -->
+
+</body>
+</html>
